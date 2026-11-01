@@ -39,7 +39,6 @@ local startup_commands = {
     "systemctl --user import-environment SSH_AUTH_SOCK", -- For running ssh-add -D in systemd
     "systemctl --user start hypridle",
     "nm-applet",
-    "vorta", -- For home directory backups
     -- "keepassxc --minimized", -- Maybe move this to systemd
     {"tutanota-desktop", 10},
     {"betterbird", 10}, -- Test this works and is silent
