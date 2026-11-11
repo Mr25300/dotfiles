@@ -23,6 +23,7 @@ return {
             "markdown_inline",
             "yaml",
             "json",
+            "xml",
             "latex",
             "r"
         }

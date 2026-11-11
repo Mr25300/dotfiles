@@ -29,6 +29,7 @@ return {
                 "markdown_oxide",
                 "yamlls",
                 "jsonls",
+                "lemminx",
                 "texlab", -- Make sure this is working
                 "r_language_server"
             }
