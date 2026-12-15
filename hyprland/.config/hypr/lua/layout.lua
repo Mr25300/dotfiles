@@ -6,7 +6,8 @@ for name, info in pairs(monitors) do
         mode = info.res or "preferred",
         position = info.pos or "auto",
         scale = info.scale or 1,
-        transform = info.transform
+        transform = info.transform,
+        disabled = info.disabled or false
     })
 
     if info.workspaces then
