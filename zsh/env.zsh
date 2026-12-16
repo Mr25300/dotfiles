@@ -5,12 +5,12 @@
 setopt extended_glob null_glob # Required for removing non-existent directories below
 
 export DOTFILES="$HOME/dotfiles"
-export BIN="$DOTFILES/bin"
+export SCRIPTS="$DOTFILES/scripts"
 
 path=(
     $path
     $HOME/.local/bin # For user-level applications
-    $BIN
+    $SCRIPTS
 )
 
 typeset -U path # Clean duplicates
